@@ -19,7 +19,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Scan with the catalog's pinned HOL scanner
-        uses: hashgraph-online/ai-plugin-scanner-action@8c2dd4f9cc381ad56496ca44aab10ce19f6bdd0f # v1.2.813
+        uses: hashgraph-online/ai-plugin-scanner-action@6ed3f34b07bbd674da934c532cc7473ab6365d29 # v1.2.821
         with:
           plugin_dir: "."
           mode: scan
