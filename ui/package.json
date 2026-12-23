@@ -18,13 +18,13 @@
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
     "react-markdown": "^10.1.0",
-    "shiki": "^4.8.2"
+    "shiki": "^4.6.0"
   },
   "devDependencies": {
-    "@types/react": "^19.3.4",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.4.0",
+    "@vitejs/plugin-react": "^6.3.0",
     "typescript": "^7.0.2",
-    "vite": "^8.4.5"
+    "vite": "^8.4.0"
   }
 }
